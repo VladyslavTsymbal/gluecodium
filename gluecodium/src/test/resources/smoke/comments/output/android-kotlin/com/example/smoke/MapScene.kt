@@ -7,6 +7,9 @@ package com.example.smoke
 
 import com.example.NativeBase
 
+/**
+ * Referencing some type [MapScene.load_scene(Int, MapScene.LoadSceneCallback?)].
+ */
 class MapScene : NativeBase {
 
     fun interface LoadSceneCallback {

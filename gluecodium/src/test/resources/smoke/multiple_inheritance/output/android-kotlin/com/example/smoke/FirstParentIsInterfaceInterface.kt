@@ -14,5 +14,6 @@ interface FirstParentIsInterfaceInterface : ParentInterface, ParentNarrowOne {
         get
         set
 
+
 }
 

@@ -9,6 +9,9 @@ import com.example.NativeBase
 
 class CtorLinks : NativeBase {
 
+    /**
+     * This class has just one constructor [create].
+     */
     class SingleCtor : NativeBase {
 
 
@@ -37,6 +40,9 @@ class CtorLinks : NativeBase {
             @JvmStatic external fun create() : Long
         }
     }
+    /**
+     * This class has just one constructor with one argument [create(Int)].
+     */
     class SingleCtorWithOneArgument : NativeBase {
 
 
@@ -65,6 +71,9 @@ class CtorLinks : NativeBase {
             @JvmStatic external fun create(arg: Int) : Long
         }
     }
+    /**
+     * This class has just one constructor with two argument [create(Int, String)].
+     */
     class SingleCtorWithTwoArgument : NativeBase {
 
 

@@ -27,11 +27,14 @@ class dodoInterface : NativeBase {
 
     private external fun cacheThisInstance()
 
+
     external fun DodoMethod(DodoParameter: String) : dodoTypes.dodoStruct
 
     var DODO_PROPERTY: Long
         external get
         external set
+
+
 
 
     companion object {

@@ -7,14 +7,30 @@ package com.example.smoke
 
 import com.example.NativeBase
 
+/**
+ * This is some very useful class.
+ * @suppress
+ */
 class ExcludedComments : NativeBase {
 
+    /**
+     * This is some very useful enum.
+     * @suppress
+     */
     enum class SomeEnum(private val value: Int) {
         USELESS(0);
     }
+    /**
+     * This is some very useful exception.
+     * @suppress
+     */
     class SomethingWrongException(val error: ExcludedComments.SomeEnum) : Exception(error.toString())
 
 
+    /**
+     * This is some very useful struct.
+     * @suppress
+     */
     class SomeStruct {
         var someField: Boolean
 
@@ -30,6 +46,10 @@ class ExcludedComments : NativeBase {
 
     }
 
+    /**
+     * This is some very useful lambda that does it.
+     * @suppress
+     */
     fun interface SomeLambda {
         fun apply(p0: String, p1: Int) : Double
     }
@@ -80,6 +100,10 @@ class ExcludedComments : NativeBase {
 
 
     companion object {
+        /**
+         * This is some very useful constant.
+         * @suppress
+         */
         val VERY_USEFUL: Boolean = true
         @JvmStatic private external fun disposeNativeHandle(nativeHandle: Long)
     }

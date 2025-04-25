@@ -14,6 +14,7 @@ interface InterfaceWithStatic {
         get
         set
 
+
     companion object {
         @JvmStatic fun staticFunction() : String {
             return InterfaceWithStaticImpl.staticFunction()

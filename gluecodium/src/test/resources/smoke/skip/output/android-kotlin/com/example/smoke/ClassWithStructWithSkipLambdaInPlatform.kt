@@ -21,6 +21,7 @@ class ClassWithStructWithSkipLambdaInPlatform : NativeBase {
 
 
 
+
     }
 
 
@@ -33,6 +34,7 @@ class ClassWithStructWithSkipLambdaInPlatform : NativeBase {
      */
     protected constructor(nativeHandle: Long, tag: Any?)
         : super(nativeHandle, { disposeNativeHandle(it) }) {}
+
 
 
 

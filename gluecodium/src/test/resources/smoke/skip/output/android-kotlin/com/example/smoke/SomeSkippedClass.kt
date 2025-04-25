@@ -22,7 +22,9 @@ class SomeSkippedClass : NativeBase {
         : super(nativeHandle, { disposeNativeHandle(it) }) {}
 
 
+
     external fun doFoo() : DontSmokeEnum
+
 
 
 

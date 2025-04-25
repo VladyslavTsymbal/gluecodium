@@ -25,6 +25,7 @@ class CollectionConstants : NativeBase {
 
 
 
+
     companion object {
         val LIST_CONSTANT: MutableList<String> = mutableListOf("foo", "bar")
         val SET_CONSTANT: MutableSet<String> = mutableSetOf("foo", "bar")

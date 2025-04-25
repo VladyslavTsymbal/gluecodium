@@ -21,6 +21,7 @@ class SkipTypes : NativeBase {
 
 
 
+
     }
 
     class NotInSwift {
@@ -31,6 +32,7 @@ class SkipTypes : NativeBase {
         constructor(fooField: String) {
             this.fooField = fooField
         }
+
 
 
 
@@ -49,6 +51,7 @@ class SkipTypes : NativeBase {
 
 
 
+
     }
 
 
@@ -61,6 +64,7 @@ class SkipTypes : NativeBase {
      */
     protected constructor(nativeHandle: Long, tag: Any?)
         : super(nativeHandle, { disposeNativeHandle(it) }) {}
+
 
 
 

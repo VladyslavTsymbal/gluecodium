@@ -51,6 +51,8 @@ class EquatableClass : NativeBase {
 
 
 
+
+
     }
 
 
@@ -67,6 +69,7 @@ class EquatableClass : NativeBase {
 
     override external fun equals(obj: Any?) : Boolean
     override external fun hashCode(): Int
+
 
 
 

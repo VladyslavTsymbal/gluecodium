@@ -6,11 +6,20 @@
 package com.example.smoke
 
 
+/**
+ * This is some very useful interface.
+ */
 interface CommentsInterface {
+    /**
+     * This is some very useful enum.
+     */
     enum class SomeEnum(private val value: Int) {
         USELESS(0),
         USEFUL(1);
     }
+    /**
+     * This is some very useful struct.
+     */
     class SomeStruct {
         var someField: Boolean
 
@@ -44,6 +53,9 @@ interface CommentsInterface {
 
 
     companion object {
+        /**
+         * This is some very useful constant.
+         */
         val VERY_USEFUL: Boolean = true
     }
 }

@@ -32,6 +32,7 @@ import com.here.gluecodium.model.lime.LimeStruct
 internal object KotlinGeneratorPredicates {
     val predicates =
         mapOf(
+            "hasAnyComment" to { CommonGeneratorPredicates.hasAnyComment(it, "Kotlin") },
             "hasStaticFunctions" to this::hasStaticFunctions,
             "needsDisposer" to this::needsDisposer,
             "needsCompanionObject" to this::needsCompanionObject,

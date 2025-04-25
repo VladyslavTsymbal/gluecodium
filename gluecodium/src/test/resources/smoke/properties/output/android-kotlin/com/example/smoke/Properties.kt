@@ -24,6 +24,8 @@ class Properties : NativeBase {
 
 
 
+
+
     }
 
 
@@ -43,26 +45,35 @@ class Properties : NativeBase {
     var builtInTypeProperty: Long
         external get
         external set
+
     val readonlyProperty: Float
         external get
+
     var structProperty: Properties.ExampleStruct
         external get
         external set
+
     var arrayProperty: MutableList<String>
         external get
         external set
+
     var complexTypeProperty: Properties.InternalErrorCode
         external get
         external set
+
     var byteBufferProperty: ByteArray
         external get
         external set
+
     var instanceProperty: PropertiesInterface
         external get
         external set
+
     var isBooleanProperty: Boolean
         external get
         external set
+
+
 
 
     companion object {
@@ -70,7 +81,9 @@ class Properties : NativeBase {
         @JvmStatic var staticProperty: String
             external get
             external set
+
         @JvmStatic val staticReadonlyProperty: Properties.ExampleStruct
             external get
+
     }
 }

@@ -20,6 +20,9 @@ class DurationSeconds : NativeBase {
         }
 
 
+
+
+
     }
 
 
@@ -34,12 +37,15 @@ class DurationSeconds : NativeBase {
         : super(nativeHandle, { disposeNativeHandle(it) }) {}
 
 
+
     external fun durationFunction(input: Duration) : Duration
     external fun nullableDurationFunction(input: Duration?) : Duration?
 
     var durationProperty: Duration
         external get
         external set
+
+
 
 
     companion object {

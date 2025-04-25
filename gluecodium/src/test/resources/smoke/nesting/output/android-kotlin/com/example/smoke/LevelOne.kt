@@ -28,6 +28,7 @@ class LevelOne : NativeBase {
 
 
 
+
                 companion object {
                     val FOO: Boolean = false
                     @JvmStatic external fun fooFactory() : LevelOne.LevelTwo.LevelThree.LevelFour
@@ -51,6 +52,7 @@ class LevelOne : NativeBase {
 
 
 
+
             companion object {
                 @JvmStatic private external fun disposeNativeHandle(nativeHandle: Long)
             }
@@ -71,6 +73,7 @@ class LevelOne : NativeBase {
 
 
 
+
         companion object {
             @JvmStatic private external fun disposeNativeHandle(nativeHandle: Long)
         }
@@ -85,6 +88,7 @@ class LevelOne : NativeBase {
      */
     protected constructor(nativeHandle: Long, tag: Any?)
         : super(nativeHandle, { disposeNativeHandle(it) }) {}
+
 
 
 

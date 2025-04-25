@@ -8,15 +8,29 @@ package com.example.smoke
 import com.example.NativeBase
 import com.example.time.Duration
 
+/**
+ * A class, which reads temperature and updates observers according to the given interval.
+ * "Subject" in observer design pattern.
+ */
 class Thermometer : NativeBase {
 
+    /**
+     * Some error code for thermometer.
+     */
     enum class SomeThermometerErrorCode(private val value: Int) {
         ERROR_NONE(0),
         ERROR_FATAL(1);
     }
+    /**
+     * This error indicates problems with notification of observers.
+     * May be thrown if observers cannot be notified.
+     */
     class NotificationException(val error: String) : Exception(error.toString())
 
 
+    /**
+     * This error indicates other problems with notification of observers.
+     */
     class AnotherNotificationException(val error: Thermometer.SomeThermometerErrorCode) : Exception(error.toString())
 
 

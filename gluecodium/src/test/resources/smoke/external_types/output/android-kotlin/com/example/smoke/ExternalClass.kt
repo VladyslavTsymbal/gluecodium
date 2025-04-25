@@ -24,6 +24,7 @@ class ExternalClass : NativeBase {
 
 
 
+
     }
 
 
@@ -43,6 +44,7 @@ class ExternalClass : NativeBase {
 
     val someProperty: String
         external get
+
 
 
 

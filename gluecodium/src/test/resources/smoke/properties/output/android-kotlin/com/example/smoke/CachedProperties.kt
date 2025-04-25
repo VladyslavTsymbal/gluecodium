@@ -40,6 +40,7 @@ class CachedProperties : NativeBase {
 
 
 
+
     companion object {
         @JvmStatic private external fun disposeNativeHandle(nativeHandle: Long)
         @JvmStatic val staticCachedProperty: ByteArray

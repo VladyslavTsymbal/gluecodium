@@ -18,6 +18,7 @@ class UseKotlinExternalConst {
 
 
 
+
     companion object {
         val DEFAULT_TRUTH: kotlin.Boolean? = true
     }

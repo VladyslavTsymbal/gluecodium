@@ -29,6 +29,7 @@ class GenericTypesWithCompoundTypes : NativeBase {
 
 
 
+
     }
 
     class ExternalStruct {
@@ -39,6 +40,7 @@ class GenericTypesWithCompoundTypes : NativeBase {
         constructor(string: String) {
             this.string = string
         }
+
 
 
 
@@ -66,6 +68,7 @@ class GenericTypesWithCompoundTypes : NativeBase {
     external fun methodWithEnumSet(input: MutableSet<GenericTypesWithCompoundTypes.SomeEnum>) : MutableSet<GenericTypesWithCompoundTypes.ExternalEnum>
     external fun methodWithInstancesList(input: MutableList<DummyClass>) : MutableList<DummyInterface>
     external fun methodWithInstancesMap(input: MutableMap<Int, DummyClass>) : MutableMap<Int, DummyInterface>
+
 
 
 

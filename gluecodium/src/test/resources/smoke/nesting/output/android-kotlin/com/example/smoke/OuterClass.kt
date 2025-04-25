@@ -28,6 +28,7 @@ class OuterClass : NativeBase {
 
 
 
+
         companion object {
             @JvmStatic private external fun disposeNativeHandle(nativeHandle: Long)
         }
@@ -71,6 +72,7 @@ class OuterClass : NativeBase {
 
 
     external fun foo(input: String) : String
+
 
 
 

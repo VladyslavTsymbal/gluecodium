@@ -22,6 +22,7 @@ class TypeCollection {
 
 
 
+
     }
 
     class StructHavingAliasFieldDefinedBelow {
@@ -36,7 +37,9 @@ class TypeCollection {
 
 
 
+
     }
+
 
 
 

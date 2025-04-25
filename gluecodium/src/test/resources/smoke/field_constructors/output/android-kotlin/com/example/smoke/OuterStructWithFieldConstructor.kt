@@ -19,6 +19,9 @@ class OuterStructWithFieldConstructor {
         }
 
 
+
+
+
     }
 
 
@@ -26,6 +29,9 @@ class OuterStructWithFieldConstructor {
     constructor(outerStructField: OuterStructWithFieldConstructor.InnerStructWithDefaults) {
         this.outerStructField = outerStructField
     }
+
+
+
 
 
 }

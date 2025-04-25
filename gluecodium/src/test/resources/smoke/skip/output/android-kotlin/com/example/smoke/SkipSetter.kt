@@ -11,5 +11,7 @@ interface SkipSetter {
 
     val foo: String
         get
+
+
 }
 

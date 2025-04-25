@@ -28,6 +28,7 @@ class OuterClassWithInheritance : ParentClass {
 
 
 
+
         companion object {
             @JvmStatic private external fun disposeNativeHandle(nativeHandle: Long)
         }
@@ -71,6 +72,7 @@ class OuterClassWithInheritance : ParentClass {
 
 
     external fun foo(input: String) : String
+
 
 
 

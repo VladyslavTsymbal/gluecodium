@@ -25,6 +25,7 @@ class GenericTypesWithBasicTypes : NativeBase {
 
 
 
+
     }
 
 
@@ -50,12 +51,16 @@ class GenericTypesWithBasicTypes : NativeBase {
     var listProperty: MutableList<Float>
         external get
         external set
+
     var mapProperty: MutableMap<Float, Double>
         external get
         external set
+
     var setProperty: MutableSet<Float>
         external get
         external set
+
+
 
 
     companion object {

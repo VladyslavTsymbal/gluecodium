@@ -78,6 +78,8 @@ class Equatable {
 
 
 
+
+
     }
 
     class EquatableNullableStruct {
@@ -142,6 +144,8 @@ class Equatable {
 
 
 
+
+
     }
 
     class NestedEquatableStruct {
@@ -174,7 +178,11 @@ class Equatable {
 
 
 
+
+
     }
+
+
 
 
 

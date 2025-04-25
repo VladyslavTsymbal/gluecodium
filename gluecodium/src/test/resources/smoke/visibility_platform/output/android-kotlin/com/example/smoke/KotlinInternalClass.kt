@@ -25,6 +25,7 @@ internal class KotlinInternalClass : NativeBase {
 
 
 
+
     companion object {
         @JvmStatic private external fun disposeNativeHandle(nativeHandle: Long)
     }

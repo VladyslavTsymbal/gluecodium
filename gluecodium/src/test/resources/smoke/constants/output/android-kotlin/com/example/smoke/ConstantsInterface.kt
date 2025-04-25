@@ -27,6 +27,9 @@ class ConstantsInterface : NativeBase {
 
 
 
+
+
+
     companion object {
         val BOOL_CONSTANT: Boolean = true
         val INT_CONSTANT: Int = -11

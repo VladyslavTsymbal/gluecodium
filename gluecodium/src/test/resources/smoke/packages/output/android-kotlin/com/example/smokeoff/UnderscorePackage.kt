@@ -25,6 +25,7 @@ class UnderscorePackage : NativeBase {
 
 
 
+
     companion object {
         @JvmStatic private external fun disposeNativeHandle(nativeHandle: Long)
         @JvmStatic external fun basicMethod(inputString: String) : String

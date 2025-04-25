@@ -22,6 +22,7 @@ class PublicStructWithInternalConstructors {
 
 
 
+
     companion object {
         @JvmStatic internal external fun make() : PublicStructWithInternalConstructors
     }

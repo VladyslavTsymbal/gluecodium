@@ -25,6 +25,7 @@ internal class InternalClassWithStaticProperty : NativeBase {
 
 
 
+
     companion object {
         @JvmStatic private external fun disposeNativeHandle(nativeHandle: Long)
         @JvmStatic var fooBar: String

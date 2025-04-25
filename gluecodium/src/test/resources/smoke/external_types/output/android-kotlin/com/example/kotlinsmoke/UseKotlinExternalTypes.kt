@@ -25,6 +25,7 @@ class UseKotlinExternalTypes : NativeBase {
 
 
 
+
     companion object {
         @JvmStatic private external fun disposeNativeHandle(nativeHandle: Long)
         @JvmStatic external fun currencyRoundTrip(input: java.util.Currency) : java.util.Currency

@@ -23,6 +23,9 @@ class BasicTypes : NativeBase {
 
 
 
+
+
+
     companion object {
         @JvmStatic private external fun disposeNativeHandle(nativeHandle: Long)
         @JvmStatic external fun stringFunction(input: String) : String

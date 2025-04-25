@@ -25,10 +25,12 @@ class dodoTypes {
 
 
 
+
         companion object {
             @JvmStatic external fun DodoCreate(DodoParameter: String) : dodoStruct
         }
     }
+
 
 
 

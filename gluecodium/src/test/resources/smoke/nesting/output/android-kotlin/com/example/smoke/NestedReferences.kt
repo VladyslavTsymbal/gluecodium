@@ -21,6 +21,7 @@ class NestedReferences : NativeBase {
 
 
 
+
     }
 
 
@@ -37,6 +38,7 @@ class NestedReferences : NativeBase {
 
 
     external fun insideOut(struct1: NestedReferences.NestedReferences, struct2: NestedReferences.NestedReferences) : NestedReferences
+
 
 
 

@@ -27,6 +27,7 @@ interface OuterInterface {
 
 
 
+
         companion object {
             @JvmStatic private external fun disposeNativeHandle(nativeHandle: Long)
         }

@@ -15,11 +15,15 @@ interface SkipProxy {
     var skippedInJava: String
         get
         set
+
     var isSkippedInSwift: Boolean
         get
         set
+
     var skippedInDart: Float
         get
         set
+
+
 }
 

@@ -29,6 +29,7 @@ class InternalPropertyOnly : NativeBase {
 
 
 
+
     companion object {
         @JvmStatic private external fun disposeNativeHandle(nativeHandle: Long)
     }

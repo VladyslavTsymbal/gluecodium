@@ -30,6 +30,8 @@ class ChildConstructors : Constructors {
 
 
 
+
+
     companion object {
         @JvmStatic external fun createNoArgsChild() : Long
         @JvmStatic external fun createCopyFromParent(other: Constructors) : Long

@@ -19,6 +19,7 @@ class VeryBoolean {
 
 
 
+
     companion object {
         @JvmStatic external fun make(value: Boolean) : VeryBoolean
     }

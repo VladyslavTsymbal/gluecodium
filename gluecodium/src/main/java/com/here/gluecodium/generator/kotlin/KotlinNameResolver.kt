@@ -91,8 +91,7 @@ internal class KotlinNameResolver(
     override fun resolveGetterName(element: Any) = (element as? LimeTypedElement)?.let { kotlinNameRules.getGetterName(it) }
 
     private fun resolveComment(limeComment: LimeComment): String {
-        // TODO: implement me!
-        return ""
+        return limeComment.getFor("Kotlin")
     }
 
     private fun resolveValue(limeValue: LimeValue): String {

@@ -30,6 +30,7 @@ internal class InternalClassInherits : NativeBase, InternalInterfaceParent {
         external set
 
 
+
     companion object {
         @JvmStatic private external fun disposeNativeHandle(nativeHandle: Long)
     }

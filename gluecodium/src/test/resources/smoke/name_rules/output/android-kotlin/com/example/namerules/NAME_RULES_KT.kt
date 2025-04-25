@@ -30,6 +30,7 @@ class NAME_RULES_KT : NativeBase {
 
 
 
+
     }
 
 
@@ -62,6 +63,7 @@ class NAME_RULES_KT : NativeBase {
     var structProperty: NAME_RULES_KT.EXAMPLE_STRUCT_KT
         external get
         external set
+
 
 
 

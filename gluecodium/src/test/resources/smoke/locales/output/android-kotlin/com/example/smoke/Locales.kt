@@ -22,6 +22,7 @@ class Locales : NativeBase {
 
 
 
+
     }
 
 
@@ -42,6 +43,7 @@ class Locales : NativeBase {
     var localeProperty: Locale
         external get
         external set
+
 
 
 

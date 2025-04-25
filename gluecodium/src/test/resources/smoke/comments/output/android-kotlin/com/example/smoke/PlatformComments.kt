@@ -13,9 +13,15 @@ class PlatformComments : NativeBase {
         USELESS(0),
         USEFUL(1);
     }
+    /**
+     * An  when something goes wrong.
+     */
     class SomethingWrongException(val error: PlatformComments.SomeEnum) : Exception(error.toString())
 
 
+    /**
+     * This is a.
+     */
     class Something {
         var nothing: String
 

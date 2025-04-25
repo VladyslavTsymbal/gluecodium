@@ -31,6 +31,7 @@ class SerializableStructWithExternalField : Parcelable {
 
 
 
+
     companion object {
         @JvmField
         val CREATOR = object : Parcelable.Creator<SerializableStructWithExternalField> {

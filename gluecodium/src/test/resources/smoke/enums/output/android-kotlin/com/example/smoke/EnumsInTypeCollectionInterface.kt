@@ -25,6 +25,7 @@ class EnumsInTypeCollectionInterface : NativeBase {
 
 
 
+
     companion object {
         @JvmStatic private external fun disposeNativeHandle(nativeHandle: Long)
         @JvmStatic external fun flipEnumValue(input: EnumsInTypeCollection.TCEnum) : EnumsInTypeCollection.TCEnum

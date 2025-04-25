@@ -23,7 +23,9 @@ class NoCacheClass : NativeBase {
         : super(nativeHandle, { disposeNativeHandle(it) }) {}
 
 
+
     external fun foo() : Unit
+
 
 
 
